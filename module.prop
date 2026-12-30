@@ -1,0 +1,6 @@
+id=sublcd_disabler
+name=SHARP SubLCD Disabler
+version=1.0
+versionCode=9
+author=tira
+description=Hides Sharp's stock rear-display app. Disable and reboot to restore the stock display.
