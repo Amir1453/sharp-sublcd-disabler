@@ -4,4 +4,4 @@ MODDIR=${0%/*}
 . "$MODDIR/checks.sh" || exit 0
 is_target && [ -f "$STOCK_APK" ] || exit 0
 # Android scans /oem after this stage. Hide only the app directory for this boot.
-mount -t tmpfs -o ro,nosuid,nodev,noexec,size=4k,mode=0755 kirie_outer "$TARGET"
+mount -t tmpfs -o ro,nosuid,nodev,noexec,size=4k,mode=0755 sublcd_disabler "$TARGET"
